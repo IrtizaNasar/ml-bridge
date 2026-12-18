@@ -104,11 +104,8 @@ For an LED's brightness in place of a servo, use `analogWrite(3, (int)(value * 2
 
 Teach the board, then upload the model so the board recognises what it was taught by itself. This section follows the **Nano Motion Classifier**; the Sound and Colour classifiers work the same way, with their own recording steps on screen.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/readme/playground-nano-motion.png">
-  <source media="(prefers-color-scheme: light)" srcset="../assets/readme/playground-nano-motion-light.png">
-  <img src="../assets/readme/playground-nano-motion-light.png" width="100%" alt="The Nano Motion Classifier: live motion lanes from the board, recordings of Punch, Wave and Everything Else, and the Live Test naming Wave." />
-</picture>
+<img src="../assets/readme/playground-nano-motion.png#gh-dark-mode-only" width="100%" alt="The Nano Motion Classifier: live motion lanes from the board, recordings of Punch, Wave and Everything Else, and the Live Test naming Wave." />
+<img src="../assets/readme/playground-nano-motion-light.png#gh-light-mode-only" width="100%" alt="The Nano Motion Classifier: live motion lanes from the board, recordings of Punch, Wave and Everything Else, and the Live Test naming Wave." />
 
 ### Which board
 

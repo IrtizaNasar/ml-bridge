@@ -14,11 +14,8 @@ Where a running model's results can go, and exactly what each app receives.
 | Serial Bridge | One line of text to a device connected in [Serial Bridge](https://github.com/IrtizaNasar/SerialBridge) | An Arduino or other board that reacts to each result |
 | Export for Web | A `.zip` file you save | The trained model itself, to use in a web page without ML Bridge open |
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/readme/deploy-send-to-other-apps.png">
-  <source media="(prefers-color-scheme: light)" srcset="../assets/readme/deploy-send-to-other-apps-light.png">
-  <img src="../assets/readme/deploy-send-to-other-apps-light.png" width="100%" alt="The Deploy tab's rail: Point detected, Send to other apps with OSC at 127.0.0.1:12000, WebSocket at ws://localhost:3100 with 1 app connected and Serial Bridge, Export for Web, and the Message panel showing what is sent." />
-</picture>
+<img src="../assets/readme/deploy-send-to-other-apps.png#gh-dark-mode-only" width="100%" alt="The Deploy tab's rail: Point detected, Send to other apps with OSC at 127.0.0.1:12000, WebSocket at ws://localhost:3100 with 1 app connected and Serial Bridge, Export for Web, and the Message panel showing what is sent." />
+<img src="../assets/readme/deploy-send-to-other-apps-light.png#gh-light-mode-only" width="100%" alt="The Deploy tab's rail: Point detected, Send to other apps with OSC at 127.0.0.1:12000, WebSocket at ws://localhost:3100 with 1 app connected and Serial Bridge, Export for Web, and the Message panel showing what is sent." />
 
 - [Choosing where to send](#choosing-where-to-send)
 - [OSC](#osc)
