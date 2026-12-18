@@ -8,8 +8,9 @@ ML Bridge serves a small library, `ml-bridge.js`, that connects a p5.js sketch o
 > Written for the next version of ML Bridge, in active development. Where 1.1.7 differs, this page says so.
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/readme/sketch-running.webp">
   <source media="(prefers-color-scheme: light)" srcset="../assets/readme/sketch-running-light.webp">
-  <img src="../assets/readme/sketch-running.webp" width="100%" alt="ML Bridge running a Hand Pose regression model with the value at 0.8, beside the sketch's code and the sketch in a browser, where a large pink circle follows the value." />
+  <img src="../assets/readme/sketch-running-light.webp" width="100%" alt="ML Bridge running a Hand Pose regression model with the value at 0.8, beside the sketch's code and the sketch in a browser, where a large pink circle follows the value." />
 </picture>
 
 - [In ML Bridge](#in-ml-bridge)

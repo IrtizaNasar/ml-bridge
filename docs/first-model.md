@@ -6,8 +6,9 @@ A webcam model that tells three things apart, sending what it sees to other apps
 > Written for the next version of ML Bridge, in active development. In 1.1.7 some names and places differ.
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/readme/studio-classification.png">
   <source media="(prefers-color-scheme: light)" srcset="../assets/readme/studio-classification-light.png">
-  <img src="../assets/readme/studio-classification.png" width="100%" alt="Studio's Training tab with two classes, Fist and Point, each showing the webcam frames recorded for it, and the live confidence of each class in the rail." />
+  <img src="../assets/readme/studio-classification-light.png" width="100%" alt="Studio's Training tab with two classes, Fist and Point, each showing the webcam frames recorded for it, and the live confidence of each class in the rail." />
 </picture>
 
 ## 1. Choose what to teach

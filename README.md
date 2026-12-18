@@ -13,8 +13,9 @@
 </p>
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/hero.webp">
   <source media="(prefers-color-scheme: light)" srcset="assets/readme/hero-light.webp">
-  <img src="assets/readme/hero.webp" width="100%" alt="Two windows. In ML Bridge, with Hand Pose as the input, a fist is recorded at 0 and a raised index finger at 1, then Run opens the Deploy tab, where the value follows the hand. Beside it, a browser runs a p5.js sketch whose circle grows and turns from blue to pink as the finger rises." />
+  <img src="assets/readme/hero-light.webp" width="100%" alt="Two windows. In ML Bridge, with Hand Pose as the input, a fist is recorded at 0 and a raised index finger at 1, then Run opens the Deploy tab, where the value follows the hand. Beside it, a browser runs a p5.js sketch whose circle grows and turns from blue to pink as the finger rises." />
 </picture>
 
 Teaching ML Bridge a raised finger with Hand Pose; a p5.js sketch follows the value.
@@ -138,8 +139,9 @@ Studio is where you build your own model: choose an input at the top, a mode (cl
 ### Classification
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/studio-classification.png">
   <source media="(prefers-color-scheme: light)" srcset="assets/readme/studio-classification-light.png">
-  <img src="assets/readme/studio-classification.png" width="100%" alt="Studio's Training tab: two class cards, Fist and Point, each holding the webcam frames recorded for it, and the live confidence of each class in the right-hand rail, Point at 100 percent." />
+  <img src="assets/readme/studio-classification-light.png" width="100%" alt="Studio's Training tab: two class cards, Fist and Point, each holding the webcam frames recorded for it, and the live confidence of each class in the right-hand rail, Point at 100 percent." />
 </picture>
 
 Each class card holds its recordings; the rail shows the live confidence of every class.
@@ -147,8 +149,9 @@ Each class card holds its recordings; the rail shows the live confidence of ever
 ### Regression
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/studio-regression.png">
   <source media="(prefers-color-scheme: light)" srcset="assets/readme/studio-regression-light.png">
-  <img src="assets/readme/studio-regression.png" width="100%" alt="Studio's Deploy tab in regression mode: two parameters, Size at 0.47 and Hue at 0.51, shown as rows with bars, with the Smoothing slider and Send to other apps in the rail." />
+  <img src="assets/readme/studio-regression-light.png" width="100%" alt="Studio's Deploy tab in regression mode: two parameters, Size at 0.47 and Hue at 0.51, shown as rows with bars, with the Smoothing slider and Send to other apps in the rail." />
 </picture>
 
 One value from 0 to 1 per parameter, live, with the Smoothing slider in the rail.
@@ -161,8 +164,9 @@ The Playground has two kinds of model, each with its own screen. Filter them by 
 - **Models you train yourself.** Record your own examples, train, and test. The Nano models (Motion, Sound and Colour) then upload to the Arduino and run on the board with no computer attached. Brain Events trains on your own blinks and jaw clenches from a Muse headband.
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/playground.webp">
   <source media="(prefers-color-scheme: light)" srcset="assets/readme/playground-light.webp">
-  <img src="assets/readme/playground.webp" width="100%" alt="The Playground gallery of six models, filtered by where they run; Object Detection is opened and finds a laptop, a book, chairs, potted plants and a table in a room." />
+  <img src="assets/readme/playground-light.webp" width="100%" alt="The Playground gallery of six models, filtered by where they run; Object Detection is opened and finds a laptop, a book, chairs, potted plants and a table in a room." />
 </picture>
 
 The gallery, then Object Detection finding everyday objects in a room.
@@ -179,8 +183,9 @@ The gallery, then Object Detection finding everyday objects in a room.
 ### Hand Pose
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/playground-hand-pose.png">
   <source media="(prefers-color-scheme: light)" srcset="assets/readme/playground-hand-pose-light.png">
-  <img src="assets/readme/playground-hand-pose.png" width="100%" alt="Hand Pose: a raised index finger with its tracked joints drawn over the webcam picture, Right Hand in the list, and Send to other apps." />
+  <img src="assets/readme/playground-hand-pose-light.png" width="100%" alt="Hand Pose: a raised index finger with its tracked joints drawn over the webcam picture, Right Hand in the list, and Send to other apps." />
 </picture>
 
 The joints of each hand, streamed to other apps or used as Studio's input.
@@ -188,8 +193,9 @@ The joints of each hand, streamed to other apps or used as Studio's input.
 ### Object Detection
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/playground-object-detection.png">
   <source media="(prefers-color-scheme: light)" srcset="assets/readme/playground-object-detection-light.png">
-  <img src="assets/readme/playground-object-detection.png" width="100%" alt="Object Detection: boxes around a laptop, a book, chairs, potted plants and a dining table in a room, with the objects listed on the right and Send to other apps." />
+  <img src="assets/readme/playground-object-detection-light.png" width="100%" alt="Object Detection: boxes around a laptop, a book, chairs, potted plants and a dining table in a room, with the objects listed on the right and Send to other apps." />
 </picture>
 
 What it finds and where, ready to send or to train on.
@@ -197,8 +203,9 @@ What it finds and where, ready to send or to train on.
 ### Nano Motion Classifier
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/playground-nano-motion.png">
   <source media="(prefers-color-scheme: light)" srcset="assets/readme/playground-nano-motion-light.png">
-  <img src="assets/readme/playground-nano-motion.png" width="100%" alt="Nano Motion Classifier: six live motion lanes from the board, recordings of Punch and Wave, the Live Test naming Wave, and Run on Board with Upload Model and Export Sketch." />
+  <img src="assets/readme/playground-nano-motion-light.png" width="100%" alt="Nano Motion Classifier: six live motion lanes from the board, recordings of Punch and Wave, the Live Test naming Wave, and Run on Board with Upload Model and Export Sketch." />
 </picture>
 
 Gestures from the board’s motion sensor, trained here and uploaded to run on the board.
@@ -206,8 +213,9 @@ Gestures from the board’s motion sensor, trained here and uploaded to run on t
 ### Brain Events
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/playground-brain-events.png">
   <source media="(prefers-color-scheme: light)" srcset="assets/readme/playground-brain-events-light.png">
-  <img src="assets/readme/playground-brain-events.png" width="100%" alt="Brain Events: the steps, the Serial Bridge connection and the Calibrate step on the left, and four live EEG lanes (tp9, af7, af8, tp10) above event cards for Blink and Clench." />
+  <img src="assets/readme/playground-brain-events-light.png" width="100%" alt="Brain Events: the steps, the Serial Bridge connection and the Calibrate step on the left, and four live EEG lanes (tp9, af7, af8, tp10) above event cards for Blink and Clench." />
 </picture>
 
 Blinks and jaw clenches from a Muse headband, after a short guided calibration.
@@ -224,8 +232,9 @@ Send each result to the tools you already use. On the **Deploy** tab, choose one
 | Export for Web | A TensorFlow.js model with its labels (Neural Network or Linear Regression) | p5.js and ml5.js, without ML Bridge running |
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/deploy-send-to-other-apps.png">
   <source media="(prefers-color-scheme: light)" srcset="assets/readme/deploy-send-to-other-apps-light.png">
-  <img src="assets/readme/deploy-send-to-other-apps.png" width="100%" alt="The Deploy tab: Point detected in a large circle, the class confidences, Send to other apps with OSC at 127.0.0.1:12000, WebSocket at ws://localhost:3100 with 1 app connected and Serial Bridge, Export for Web, and the Message panel showing the label and confidence being sent." />
+  <img src="assets/readme/deploy-send-to-other-apps-light.png" width="100%" alt="The Deploy tab: Point detected in a large circle, the class confidences, Send to other apps with OSC at 127.0.0.1:12000, WebSocket at ws://localhost:3100 with 1 app connected and Serial Bridge, Export for Web, and the Message panel showing the label and confidence being sent." />
 </picture>
 
 The Deploy tab: the live result, where it goes, and the message being sent.
@@ -297,8 +306,9 @@ function draw() {
 ```
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/sketch-running.webp">
   <source media="(prefers-color-scheme: light)" srcset="assets/readme/sketch-running-light.webp">
-  <img src="assets/readme/sketch-running.webp" width="100%" alt="The sketch.js code beside a browser running it: the circle grows and turns pink as the Finger value from ML Bridge rises, and shrinks back to blue as it falls." />
+  <img src="assets/readme/sketch-running-light.webp" width="100%" alt="The sketch.js code beside a browser running it: the circle grows and turns pink as the Finger value from ML Bridge rises, and shrinks back to blue as it falls." />
 </picture>
 
 The sketch above, running.
