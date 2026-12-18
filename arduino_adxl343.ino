@@ -1,3 +1,6 @@
+// ML Bridge example code. MIT License, Copyright (c) 2025-2026 Irtiza Nasar.
+// Free to use, copy, modify and share; see the Licence section of README.md and section 3 of LICENSE.
+
 /*
  * ML Bridge - ADXL343 Accelerometer Example
  * 
